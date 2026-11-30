@@ -1,0 +1,33 @@
+# Obliterator: dark alien tunnel, sand and rust earth, teal carapace, purple armour, electric-blue orbs.
+# Sampled from the wallpaper.
+mode = "dark"
+
+accent = "#4fb8d8"
+selection = "#26363f"
+muted = "#5c4c40"
+
+background = "#130f0c"
+dark_background = "#0e0b09"
+darker_background = "#090706"
+lighter_background = "#221a15"
+
+foreground = "#d9c9b5"
+dark_foreground = "#8c7b69"
+light_foreground = "#e5d7c5"
+bright_foreground = "#f3eadc"
+
+red = "#c8573e"
+yellow = "#d9a65c"
+orange = "#c97b42"
+green = "#7fae8c"
+cyan = "#5fc2c6"
+blue = "#3f8fd6"
+magenta = "#8b7dc8"
+brown = "#7a5034"
+
+bright_red = "#e3735b"
+bright_yellow = "#ecc17b"
+bright_green = "#a0d4b1"
+bright_cyan = "#9fd3d4"
+bright_blue = "#6cc1ff"
+bright_magenta = "#aa9ce1"
